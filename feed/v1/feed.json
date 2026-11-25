@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "published": "2026-11-14T12:16:09Z",
+  "published": "2026-11-25T16:52:14Z",
   "fuelPrices": [
     {
       "year": 2026,
@@ -141,6 +141,13 @@
       "petrol": 1.691,
       "diesel": 1.965,
       "lpg": 0.957
+    },
+    {
+      "year": 2026,
+      "week": 46,
+      "petrol": 1.624,
+      "diesel": 1.893,
+      "lpg": 0.985
     }
   ],
   "foreignRatePeriods": [
